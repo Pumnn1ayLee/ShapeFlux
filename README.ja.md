@@ -6,11 +6,12 @@ ShapeFlux は、選択的レプリケーション、決定論的な差分配信�
 
 ## 言語
 
-- English: `README.md`（正本）
-- 简体中文: `README.zh-CN.md`
-- 日本語: `README.ja.md`
-- Español: `README.es.md`
-- 翻訳インデックス: `i18n/languages.md`
+[![English](https://img.shields.io/badge/English-README-1f6feb?style=for-the-badge)](./README.md)
+[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E8%AF%B4%E6%98%8E-2da44e?style=for-the-badge)](./README.zh-CN.md)
+[![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-README-d97706?style=for-the-badge)](./README.ja.md)
+[![Español](https://img.shields.io/badge/Espa%C3%B1ol-README-b42318?style=for-the-badge)](./README.es.md)
+
+翻訳インデックス: `i18n/languages.md`
 
 ## 目次
 
