@@ -1,0 +1,33 @@
+{
+  "name": "@shapeflux/sflux",
+  "version": "0.1.0",
+  "description": "ShapeFlux CLI launcher for the sync-server runtime",
+  "license": "MIT OR Apache-2.0",
+  "bin": {
+    "sflux": "./scripts/sflux.cjs"
+  },
+  "scripts": {
+    "postinstall": "node ./scripts/npm-postinstall.cjs",
+    "build:sflux": "cargo build -p sync-server --bin sflux --release"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "apps",
+    "crates",
+    "docs",
+    "Cargo.toml",
+    "Cargo.lock",
+    "README.md",
+    "scripts/sflux.cjs",
+    "scripts/npm-postinstall.cjs"
+  ],
+  "keywords": [
+    "shapeflux",
+    "sync",
+    "rust",
+    "websocket",
+    "cdc"
+  ]
+}

@@ -1,0 +1,4 @@
+[alias]
+sflux = "run -p sync-server --bin sflux --"
+sflux-release = "run --release -p sync-server --bin sflux --"
+sflux-cli = "run -p sync-cli --"

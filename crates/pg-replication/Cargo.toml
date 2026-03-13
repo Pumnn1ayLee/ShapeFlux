@@ -1,0 +1,16 @@
+[package]
+name = "pg-replication"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+pg-cdc = { path = "../pg-cdc" }
+pgwire-replication.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sync-core = { path = "../sync-core" }
+thiserror.workspace = true
+tokio.workspace = true
+tokio-postgres.workspace = true
+tracing.workspace = true

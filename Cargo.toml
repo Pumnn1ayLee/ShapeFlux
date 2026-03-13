@@ -1,0 +1,23 @@
+[workspace]
+members = ["apps/sync-cli", "apps/sync-server", "crates/pg-cdc", "crates/pg-replication", "crates/sync-core", "crates/sync-log", "crates/sync-protocol"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+license = "MIT OR Apache-2.0"
+version = "0.1.0"
+
+[workspace.dependencies]
+clap = { version = "4.6.0", features = ["derive"] }
+futures-util = "0.3.31"
+pgwire-replication = "0.2.0"
+rusqlite = { version = "0.38.0", features = ["bundled"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+thiserror = "2.0.18"
+tokio = { version = "1.48.0", features = ["full"] }
+tokio-postgres = "0.7.15"
+tokio-tungstenite = "0.28.0"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.20", features = ["fmt", "env-filter"] }
+uuid = { version = "1.21.0", features = ["serde", "v7"] }

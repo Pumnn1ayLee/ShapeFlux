@@ -1,0 +1,24 @@
+{
+  "principals": [
+    {
+      "client_id": "client-a",
+      "tenant_id": "tenant-a",
+      "allow_all_registered_shapes": false,
+      "allowed_shapes": ["tenant-a-open-issues"],
+      "allowed_mutation_tables": ["issues"]
+    }
+  ],
+  "shapes": [
+    {
+      "shape": {
+        "id": "tenant-a-open-issues",
+        "table": "issues",
+        "tenant_id": "tenant-a",
+        "equals": {
+          "status": "open"
+        }
+      },
+      "allowed_client_ids": []
+    }
+  ]
+}
